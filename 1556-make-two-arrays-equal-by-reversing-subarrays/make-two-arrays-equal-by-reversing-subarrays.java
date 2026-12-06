@@ -1,15 +1,35 @@
 class Solution {
     public boolean canBeEqual(int[] target, int[] arr) {
 
+             
+                                                            
+                                                            
+      boolean flag = true;                                       
+                                                            
+                                                            
+     if(target.length != arr.length){                           
+                                                            
+         flag = false;                                          
+          System.out.println(" The length not equal : " + flag); 
+                                                            
+           }                                                          
+                                                            
+                                                                                        
+                                                            
+                                                            
+          Arrays.sort(arr);
+          Arrays.sort(target); 
 
-        if (target.length != arr.length) {
-            return false;
-        }
 
-        Arrays.sort(target);
-        Arrays.sort(arr);
 
-        return Arrays.equals(target, arr);
+        return Arrays.equals(target,arr);                                         
+                                                                       
+                                                     
+                                                            
+                      
+                                                            
+                                                            
+                                                            
         
     }
 }
